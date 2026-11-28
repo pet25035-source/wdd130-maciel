@@ -1,7 +1,8 @@
-# Clear Skies & Stargazing
+# A Reader's Journal
 
-WDD 130 Client / Developer Team Project repository for *Clear Skies & Stargazing*.
+Book log and review website for Project 3 (`wdd130-maciel`), developed for Kieran's site plan.
 
-- **Live Site:** https://pet25035-source.github.io/wdd130-maciel/
-- **Home Page (`index.html`):** Lead Developer (`pet25035-source`)
-- **Child Pages:** `gear.html` (`cartermanwaring`), `highlights.html` (`UnfussyRogue8`)
+## Project Structure
+* `index.html` — Home page, featured books, and journal overview
+* `styles/style.css` — Layout, typography, and component styles
+* `images/` — Site logo, banner, and book cover assets
