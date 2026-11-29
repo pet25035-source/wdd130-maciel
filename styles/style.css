@@ -105,3 +105,10 @@ main {
   border-radius: 4px;
   margin-bottom: 0.75rem;
 }
+footer {
+  background-color: #2c241b;
+  color: #f7f4ee;
+  text-align: center;
+  padding: 1.25rem 1.5rem;
+  margin-top: 2rem;
+}
