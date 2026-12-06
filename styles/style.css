@@ -112,3 +112,37 @@ footer {
   padding: 1.25rem 1.5rem;
   margin-top: 2rem;
 }
+
+.page-title {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #2c241b;
+}
+
+.book-entry {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+  padding: 1.5rem 0;
+  border-bottom: 1px solid #dfd7cb;
+}
+
+.book-entry img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.book-entry h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .book-entry {
+    grid-template-columns: 1fr;
+  }
+}
